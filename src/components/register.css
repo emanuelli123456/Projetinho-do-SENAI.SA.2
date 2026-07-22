@@ -1,0 +1,16 @@
+.formRegistro{
+    display:flex;
+    flex-direction: column;
+}
+.labelRegistro{
+   padding-left: 130px;
+
+}
+.inputRegistro{
+   width: 500px;
+   background-color: darkslategrey
+}
+.buttonRegistro{
+    width: 200px;
+    background-color: grey
+}
